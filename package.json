@@ -1,0 +1,27 @@
+{
+  "name": "ppdb-humairah-backend",
+  "version": "1.0.0",
+  "description": "Backend REST API Sistem Informasi PPDB Pondok Pesantren Humairah (Express.js + MySQL2 tanpa ORM)",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node src/scripts/seed.js",
+    "migrate:midtrans": "node src/scripts/migrateMidtrans.js",
+    "test": "node src/scripts/verifyAll.js"
+  },
+  "private": true,
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0",
+    "mysql2": "^3.12.0"
+  }
+}
